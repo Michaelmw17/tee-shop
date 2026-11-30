@@ -30,7 +30,7 @@
     "next": "^16.1.6",
     "react": "19.1.0",
     "react-dom": "19.1.0",
-    "stripe": "^19.2.0"
+    "stripe": "^23.2.0"
   },
   "devDependencies": {
     "@next/bundle-analyzer": "^16.1.6",
