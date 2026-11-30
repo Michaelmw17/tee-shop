@@ -7,7 +7,7 @@ import { getAllProducts } from '@/lib/products';
 // Initialize Stripe only if the secret key is available
 const stripe = process.env.STRIPE_SECRET_KEY
   ? new Stripe(process.env.STRIPE_SECRET_KEY, {
-      apiVersion: '2025-10-29.clover',
+      apiVersion: '2026-11-18.endive',
     })
   : null;
 
@@ -180,7 +180,7 @@ export async function POST(request: NextRequest) {
 
     // Create Stripe checkout session
     const session = await stripe.checkout.sessions.create({
-      payment_method_types: ['card'],
+      allowed_payment_method_types: ['card'],
       line_items: lineItems,
       mode: 'payment',
       success_url: `${appUrl}/checkout/success?session_id={CHECKOUT_SESSION_ID}`,
