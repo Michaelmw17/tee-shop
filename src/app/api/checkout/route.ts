@@ -6,9 +6,7 @@ import { getAllProducts } from '@/lib/products';
 
 // Initialize Stripe only if the secret key is available
 const stripe = process.env.STRIPE_SECRET_KEY
-  ? new Stripe(process.env.STRIPE_SECRET_KEY, {
-      apiVersion: '2026-11-18.endive',
-    })
+  ? new Stripe(process.env.STRIPE_SECRET_KEY)
   : null;
 
 const MAX_BODY_BYTES = 10 * 1024;

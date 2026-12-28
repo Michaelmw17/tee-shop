@@ -3,9 +3,7 @@ import Stripe from 'stripe';
 
 // Initialize Stripe only if the secret key is available
 const stripe = process.env.STRIPE_SECRET_KEY
-  ? new Stripe(process.env.STRIPE_SECRET_KEY, {
-      apiVersion: '2026-11-18.endive',
-    })
+  ? new Stripe(process.env.STRIPE_SECRET_KEY)
   : null;
 
 // Stripe Checkout Session ids look like cs_test_a1B2... or cs_live_a1B2...
