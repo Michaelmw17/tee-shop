@@ -16,9 +16,7 @@ function getStripe(): Stripe {
     if (!secretKey) {
       throw new Error('STRIPE_SECRET_KEY environment variable is not set');
     }
-    stripeInstance = new Stripe(secretKey, {
-      apiVersion: '2026-11-18.endive',
-    });
+    stripeInstance = new Stripe(secretKey);
   }
   return stripeInstance;
 }
